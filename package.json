@@ -1,0 +1,34 @@
+{
+  "name": "galdamez-aparicio-landing",
+  "version": "1.0.0",
+  "description": "Landing page profesional para Galdámez & Aparicio - Servicios de Contabilidad, Auditoría y Capacitaciones",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server",
+    "dev": "http-server -p 8000 -c-1",
+    "build": "echo 'No build needed - static site'",
+    "minify": "html-minifier --input-dir . --output-dir ./dist",
+    "test": "echo 'Add tests here'"
+  },
+  "keywords": [
+    "contabilidad",
+    "auditoría",
+    "capacitaciones",
+    "landing-page",
+    "El Salvador",
+    "galdámez aparicio"
+  ],
+  "author": "Galdámez & Aparicio",
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/galdamez-aparicio-landing.git"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "html-minifier": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

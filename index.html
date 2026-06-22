@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galdámez & Aparicio - Servicios de Contabilidad, Auditoría y Capacitaciones profesionales en El Salvador">
+    <meta name="keywords" content="contabilidad, auditoría, capacitaciones, impuestos, asesoría tributaria">
+    <meta name="author" content="Galdámez & Aparicio">
+    <title>Galdámez & Aparicio | Contabilidad, Auditoría y Capacitaciones</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./img/favicon_g&a.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo-section">
+                <img src="./img/logotipo-nav.png" alt="Logo de Galdámez & Aparicio" loading="lazy">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#sobre">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#sobre">Sobre Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>Cifras claras. Decisiones seguras.</h2>
+                <p>Servicios profesionales de Contabilidad, Auditoría y Capacitaciones con la rigurosidad y confianza que tu empresa necesita para crecer.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="document.getElementById('contacto').scrollIntoView({behavior: 'smooth'})">Solicitar Asesoría</button>
+                    <button class="btn btn-secondary" onclick="document.getElementById('servicios').scrollIntoView({behavior: 'smooth'})">Conocer Servicios</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-shape"></div>
+                <img src="./img/hero-image.jpg" alt="Equipo profesional de Galdámez & Aparicio" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Soluciones integrales adaptadas a las necesidades de tu empresa</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3>Asesoría Tributaria e Impuestos</h3>
+                    <p>Auditorías financieras, fiscales y operativas con metodología rigurosa para fortalecer el control interno de tu organización.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                        </svg>
+                    </div>
+                    <h3>Servicios de Contabilidad</h3>
+                    <p>Gestión contable integral, estados financieros, cumplimiento fiscal y reportería ejecutiva para la toma de decisiones.s</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11 7h2v2h-2zm0 4h2v2h-2zm0 4h2v2h-2zM7 7h2v2H7zm0 4h2v2H7zm0 4h2v2H7zm8-8h2v2h-2zm0 4h2v2h-2z"/>
+                        </svg>
+                    </div>
+                    <h3>Capacitaciones para PYMES</h3>
+                    <p>Programas y diplomados diseñados para potenciar el liderazgo financiero y las competencias técnicas de tu equipo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Una relación de trabajo basada en la confianza</h2>
+                    <p>En Galdámez & Aparicio aceptamos el compromiso y responsabilidad en representación de nuestros clientes para desarrollar una red de trabajo donde la excelencia es la meta por alcanzar.</p>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <h4>Misión</h4>
+                            <p>Aceptar el compromiso y responsabilidad en representación de
+                            nuestros clientes y así desarrollar una red de trabajo para crear una
+                            relación común y duradera, en la que la excelencia es la meta por
+                            alcanzar.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>Visión</h4>
+                            <p>Establecer una relación de trabajo duradera basada en la confianza,
+                            el profesionalismo y la responsabilidad, para alcanzar juntos la
+                            consolidación en pro del desarrollo financiero, profesional, comercial
+                            y el desarrollo local.</p>
+                        </div>
+                    </div>
+                    <div class="values-list">
+                        <h4>Nuestros Valores</h4>
+                        <ul>
+                            <li>Honestidad</li>
+                            <li>Responsabilidad</li>
+                            <li>Pasión</li>
+                            <li>Adaptabilidad</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <img src="./img/about-image.jpg" alt="Equipo de profesionales" loading="lazy">
+                    <div class="about-shape"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>+50</h3>
+                    <p>Clientes Satisfechos</p>
+                </div>
+                <div class="stat-card">
+                    <h3>5+</h3>
+                    <p>Años de Experiencia</p>
+                </div>
+                <div class="stat-card">
+                    <h3>100%</h3>
+                    <p>Profesionalismo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ponte en Contacto</h2>
+                <p>Hablemos de cómo podemos ayudar a tu empresa.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Servicio de Interés *</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="tributaria">Asesoría Tributaria</option>
+                            <option value="contabilidad">Servicios de Contabilidad</option>
+                            <option value="capacitaciones">Capacitaciones</option>
+                            <option value="legalidades">Legalidades</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Consulta</button>
+                    <p class="form-note">Nos pondremos en contacto pronto</p>
+                </form>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3>Información de Contacto</h3>
+                        <div class="info-item">
+                            <span class="label">Teléfonos</span>
+                            <a href="tel:+50378871483">(+503) 7887 1483</a>
+                            <a href="tel:+50379864546">(+503) 7986 4546</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Correo Electrónico</span>
+                            <a href="mailto:flora@galdamezyaparicio.com">flora@galdamezyaparicio.com</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Ubicación</span>
+                            <p>Colonia Utila, sobre Boulevard Sur<br>#17A, Santa Tecla<br>La Libertad, El Salvador</p>
+                        </div>
+                    </div>
+                    <div class="info-card dark">
+                        <h3>Horario de Atención</h3>
+                        <div class="hours">
+                            <div class="hour-item">
+                                <span>Lunes a Viernes</span>
+                                <span>8:00 AM - 5:00 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span> Sabados y Domingos</span>
+                                <span>Cerrado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Galdámez & Aparicio</h4>
+                    <p>Servicios profesionales de Contabilidad, Auditoría y Capacitaciones con la rigurosidad y confianza que tu empresa necesita para crecer</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#sobre">Sobre Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Asesoría Tributaria</a></li>
+                        <li><a href="#servicios">Contabilidad</a></li>
+                        <li><a href="#servicios">Capacitaciones</a></li>
+                        <li><a href="#servicios">Legalidades</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=100067446015041" aria-label="Facebook" target="_blank">f</a>
+                        <a href="https://www.instagram.com/despacho_galdamez_y_aparicio/" aria-label="Instagram" target="_blank">ig</a>
+                        <a href="https://www.linkedin.com/company/despacho-galdamez-aparicio/" aria-label="LinkedIn" target="_blank">in</a>
+                        <a href="https://api.whatsapp.com/send?phone=50378871483" aria-label="WhatsApp" target="_blank">wa</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Galdámez & Aparicio. Todos los derechos reservados.</p>
+                <p>Sitio web diseñado por <a href="https://www.jomrivas.com" target="_blank">jomrivas.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

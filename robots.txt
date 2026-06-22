@@ -1,0 +1,30 @@
+# robots.txt - Galdámez & Aparicio
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /*.php$
+Disallow: /*?*
+Disallow: /*&*
+
+# Permitir acceso a static assets
+Allow: /images/
+Allow: /style.css
+Allow: /script.js
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# Sitemap
+Sitemap: https://www.galdamezyaparicio.com/sitemap.xml
+
+# Crawl delay (opcional, en segundos)
+Crawl-delay: 1
